@@ -46,7 +46,7 @@ El archivo se genera automáticamente cuando se ejecuta el programa por primera 
 Para probar el proyecto, primero se debe descargar el repositorio:
 
 ```bash
-git clone https://github.com/USUARIO/REPOSITORIO.git
+git clone https://github.com/wopinedam-lab/POO_Actividad6.git
 ```
 
 Ingresar a la carpeta del proyecto:
