@@ -52,7 +52,7 @@ git clone https://github.com/wopinedam-lab/POO_Actividad6.git
 Ingresar a la carpeta del proyecto:
 
 ```bash
-cd REPOSITORIO
+cd POO_Actividad6
 ```
 
 Finalmente, ejecutar el archivo principal:
