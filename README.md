@@ -58,7 +58,7 @@ cd POO_Actividad6
 Finalmente, ejecutar el archivo principal:
 
 ```bash
-python agenda.p
+python agenda.py
 ```
 
 ## 6. Guía de utilización
