@@ -21,6 +21,7 @@ El programa implementa las cuatro operaciones fundamentales del modelo CRUD:
 | **Consultar** | Presenta los contactos almacenados y permite realizar búsquedas. |
 | **Modificar** | Actualiza la información de un contacto previamente seleccionado. |
 | **Eliminar** | Retira un contacto de la agenda después de solicitar confirmación. |
+| **vaciar** | Limpia los campos de nombre, correo y número telefónico para dejar el formulario listo para realizar una nueva búsqueda, registrar un contacto o actualizar información. |
 
 ## 3. Almacenamiento de información
 
